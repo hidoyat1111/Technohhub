@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <title>Document</title>
+    <style>
+        body {
+            background-color: aqua;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        h1 {
+            font-size: 30px;
+            color: black;
+        }
+
+        .container a {
+            margin-left: 15px;
+            text-decoration: none;
+            color: blue;
+            font-weight: bold;
+        }
+
+        main {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: yellow;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+            width: 200px;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card h2 {
+            font-size: 20px;
+            color: black;
+        }
+
+        footer {
+            background-color: aqua;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .footer p {
+            background-color: aliceblue;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .container a {
+                margin: 5px 0;
+            }
+
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Hello class</h1>
+            <div>
+                <a href="https://google.com" target="_blank">Google</a>
+                <a href="https://wikipedia.com" target="_blank">Wikipedia</a>
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://stackoverflow.com" target="_blank">StackOverflow</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="cards">
+            <div class="card">
+                <h2>Card 1</h2>
+            </div>
+            <div class="card">
+                <h2>Card 2</h2>
+            </div>
+            <div class="card">
+                <h2>Card 3</h2>
+            </div>
+            <div class="card">
+                <h2>Card 4</h2>
+            </div>
+            <div class="card">
+                <h2>Card 5</h2>
+            </div>
+            <div class="card">
+                <h2>Card 6</h2>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <p>2025 Copyright</p>
+        </div>
+    </footer>
+</body>
+
+</html>
