@@ -36,9 +36,6 @@ body {
     object-fit: cover;
 }
 
-
-
-
 .menu a {
     color: white;
     text-decoration: none;
@@ -55,10 +52,9 @@ body {
 }
 
 
-/* .footer {
-            background-color: rgb(30, 92, 143);
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-     */
+.footer {
+    background-color: rgb(30, 92, 143);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
